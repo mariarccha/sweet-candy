@@ -1,0 +1,167 @@
+/* GERAL */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Georgia', serif;
+}
+
+body {
+  background-color: #fff5f7;
+  color: #5c3d4e;
+}
+
+/* CABEÇALHO */
+header {
+  background-color: #ffd6e0;
+  text-align: center;
+  padding: 30px;
+}
+
+h1 {
+  font-size: 2.5rem;
+  color: #c9507a;
+  letter-spacing: 4px;
+}
+
+header p {
+  font-size: 0.9rem;
+  letter-spacing: 3px;
+  color: #a0687a;
+  margin-top: 5px;
+}
+
+/* MENU DE NAVEGAÇÃO */
+nav {
+  background-color: #ffb3c6;
+  padding: 12px;
+  text-align: center;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+}
+
+nav a {
+  text-decoration: none;
+  color: #7a2d4e;
+  font-size: 0.95rem;
+  letter-spacing: 2px;
+}
+
+nav a:hover {
+  color: #c9507a;
+}
+
+/* CONTEÚDO PRINCIPAL */
+main {
+ color: #c9507a;
+  font-size: 1.5rem;
+  margin-bottom: 10px;
+  border-bottom: 2px solid #ffd6e0;
+  padding-bottom: 5px;
+}
+
+section {
+  margin-bottom: 40px;
+}
+
+h2 {
+  color: #c9507a;
+  font-size: 1.5rem;
+  margin-bottom: 10px;
+  border-bottom: 2px solid #ffd6e0;
+  padding-bottom: 5px;
+}
+
+p {
+  line-height: 1.8;
+  font-size: 0.95rem;
+}
+
+/* CARDS DO MENU */
+article {
+  background-color: #fff0f3;
+  border: 1px solid #ffd6e0;
+  border-radius: 16px;
+  padding: 20px;
+  margin-bottom: 15px;
+}
+
+h3 {
+  color: #c9507a;
+  margin-bottom: 8px;
+}
+
+article a {
+  display: inline-block;
+  margin-top: 10px;
+  background-color: #ffb3c6;
+  color: #7a2d4e;
+  padding: 8px 20px;
+  border-radius: 20px;
+  text-decoration: none;
+  font-size: 0.85rem;
+}
+
+article a:hover {
+  background-color: #c9507a;
+  color: white;
+}
+
+/* RODAPÉ */
+footer {
+  background-color: #ffd6e0;
+  text-align: center;
+  padding: 25px;
+  font-size: 0.85rem;
+  color: #a0687a;
+  margin-top: 40px;
+}
+
+footer a {
+  color: #c9507a;
+  text-decoration: none;
+  margin: 0 8px;
+}
+
+footer a:hover {
+  text-decoration: underline;
+}
+/* FORMULÁRIO */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+input, textarea {
+    padding: 12px;
+    border: 1px solid #ffd6e0;
+    border-radius: 12px;
+    font-size: 0.9rem;
+    outline: none;
+    background-color: #fff0f3;
+}
+
+textarea {
+    height: 120px;
+}
+
+button {
+    background-color: #c9507a;
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 20px;
+    font-size: 0.95rem;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #a0687a;
+}
